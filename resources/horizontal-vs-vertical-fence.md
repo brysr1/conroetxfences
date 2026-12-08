@@ -11,7 +11,7 @@ lede: "Horizontal boards look sharp and cost more to build right. Vertical picke
 date: 2026-12-08
 read: 4
 image: /assets/images/fences/horizontal-vs-vertical-fence.png
-alt: "Horizontal cedar board fence meeting a vertical cedar picket privacy fence at a corner post in a pine-shaded backyard, showing a horizontal vs. vertical fence side by side"
+alt: "Cedar privacy fence under tall pines that changes from horizontal boards to vertical shadowbox pickets at a capped post, showing a horizontal vs. vertical fence side by side"
 related:
   - /fence-styles/horizontal-modern/
   - /resources/board-on-board-vs-shadowbox-fence/
