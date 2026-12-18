@@ -29,7 +29,7 @@ faqs:
 
 <h2>Which parts are ready on day one</h2>
 <p><strong>Kiln-dried cedar pickets.</strong> These are dried at the mill, so they are ready for stain as soon as the fence is built. The pickets are most of what you see and take the most weather, so staining them right away puts protection where it does the most good.</p>
-<p><strong>Treated pine framing.</strong> We build posts, rails, and the rot board from pressure-treated pine because it is the stiffer, ground-contact-rated choice. The preservative is forced into the wood with water at the treating plant, so those boards often arrive heavy and damp to the touch. On wet pine, stain soaks in unevenly and looks blotchy.</p>
+<p><strong>Treated pine framing.</strong> We build posts, rails, and the rot board from pressure-treated pine because it is the stiffer, ground-contact-rated choice. The preservative is forced into the wood with water at the treating plant, so treated pine holds more moisture inside than kiln-dried cedar and takes a while to dry out fully. Until it does, stain can soak in unevenly and look blotchy.</p>
 <p>A fence built entirely from treated pine, pickets included, is where waiting matters most. Some treated lumber is kiln-dried after treatment and can be finished much sooner, so ask what you are getting. Our <a href="/resources/cedar-vs-pine-fence/">cedar vs. pine comparison</a> covers how each wood moves as it dries.</p>
 
 <h2>The treated frame: stain now or later?</h2>
